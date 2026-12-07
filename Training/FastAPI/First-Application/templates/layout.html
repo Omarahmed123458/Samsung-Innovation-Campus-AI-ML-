@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <title>
+        {% if title %}
+        fastAPI BLOG - {{title}}
+        {% else %}
+        fastAPI Blog
+        {% endif %}
+    </title>
+    <body>
+        {% block content %}
+        {% endblock content %}
+    </body>
+</html>
